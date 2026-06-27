@@ -20,14 +20,21 @@ This script covers **21 essential tasks** broken down into the following Python 
 
 ## 💻 Code Structure & Examples
 
-Here is a quick look at how the code is structured and implemented:
+Here is a quick look at how the code is structured and implemented using core features from the project:
 
-### 1. String & List Operations
+### 1. Dictionary Iteration & Aggregation
+Using a `for` loop to dynamically iterate through dictionary values and calculate the total sum:
 ```python
-# Splitting strings into words
-sentence = "Bu bir testdir"
-word_list = sentence.split() # Output: ['Bu', 'bir', 'testdir']
+# Summing up numerical data stored inside dictionary values using loops
+prices = {"apple": 5, "banana": 3}
+total_revenue = 0
 
-# List manipulation
-fruits = ["apple", "banana", "cherry"]
-fruits = "orange" # Modifying elements by index
+for price in prices.values():
+    total_revenue += price
+
+# Adding a new element to the list and calculating its dynamic length
+rengler = ["qırmızı", "yaşıl"]
+
+rengler.append('yeni element')
+print(rengler)     # Output: ["qırmızı", "yaşıl", "yeni element"]
+print(len(rengler)) # Output: 3
